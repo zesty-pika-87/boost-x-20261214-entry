@@ -1,6 +1,7 @@
 // Boost X entry: four posts from one public account, each answering a different
 // make.fun post, handed in through POSTS.json. This program only copies that
-// list to the output directory; the posts themselves are the entry.
+// list to the output directory; the posts themselves are the entry. Keeping
+// the copy byte-for-byte makes both grading runs produce identical output.
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
